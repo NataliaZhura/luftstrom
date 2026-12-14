@@ -57,13 +57,14 @@
  function choose(){
   const f=$('#selectorForm');if(!f||!f.reportValidity())return false;
   const v=values();recommendation=v.mount==='recessed'?'tectum':v.object==='industry'?'grandis':v.mount==='vertical'&&v.object==='architecture'?'ventus':'urban';
-  const needsReview=v.object==='industry'&&v.mount==='recessed';
+  const needsReview=(v.object==='industry'&&v.mount==='recessed')||(recommendation==='ventus'&&v.heat==='ambient');
   $('#resultName').textContent=needsReview?'Индивидуальный подбор':series[recommendation].name;
   const desc={urban:'Универсальная серия для торговых входных групп.',ventus:'Вертикальная дизайнерская серия для архитектурных входных групп.',tectum:'Серия для установки в подвесной потолок коммерческого помещения.',grandis:'Промышленная серия с горизонтальным или вертикальным монтажом.'};
-  $('#resultDescription').textContent=needsReview?'Для сочетания промышленного объекта и скрытого монтажа требуется проверка проектного решения.':desc[recommendation];
-  $('#resultSize').textContent=v.height+' × '+v.width+' м';$('#resultMount').textContent=mountLabels[v.mount];
+  $('#resultDescription').textContent=needsReview?(recommendation==='ventus'?'Исполнение VENTUS без нагрева не подтверждено в доступном каталоге. Требуется проверка решения инженером.':'Для сочетания промышленного объекта и скрытого монтажа требуется проверка проектного решения.'):desc[recommendation];
+  $('#resultSize').textContent=v.width+' × '+v.height+' м';$('#resultMount').textContent=mountLabels[v.mount];
   $('#resultLink').hidden=needsReview;$('#resultLink').href='products/'+recommendation+'/';
   $('#selectionNote').textContent='Высота, ширина и источник тепла включаются в запрос. Мощность, допустимые размеры проёма и точную модификацию проверяет инженер по техническому каталогу.';
+  document.dispatchEvent(new CustomEvent('luftstrom:selection',{detail:{...v,id:recommendation,needsReview}}));
   return true;
  }
  if($('#selectorForm')){
