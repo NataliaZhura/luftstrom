@@ -54,3 +54,4 @@ html{scroll-behavior:auto}.section-head>p{max-width:none}.catalog-preview .secti
 .enquiry-photo{width:100%;height:160px;object-fit:cover;object-position:50% 55%;margin-top:24px;max-width:440px}
 @media(max-width:767px){.projects-grid.grid{grid-template-columns:1fr}.projects-grid.grid>article{grid-column:1}.project-line h3{font-size:26px}.enquiry-photo{max-width:none;height:180px}}
 @media(max-width:480px){.hero__stage{height:224px}}
+@media(min-width:768px) and (max-width:1023px){.hero__head{grid-template-columns:1fr;gap:24px}.hero-home h1{font-size:52px}.hero-summary .hero__lead{max-width:60ch}.hero-summary .btn-row{margin-top:20px;gap:24px}.hero__in{gap:24px}.hero__stage{min-height:180px}}
