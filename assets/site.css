@@ -49,3 +49,8 @@ footer.footer.closing>.wrap{display:block}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;animation-iteration-count:1!important}}
 @media(max-width:767px){main>section.section>.wrap.engineering-grid{grid-template-columns:1fr;gap:40px}.hero__stage{display:block}.hero-image-main{height:100%}.hero__stage>.hero-image-side{display:none}}
 @media(max-width:480px){.selection-result h3{font-size:30px}.hero-note{display:block;font-size:12px;margin-top:16px}}
+html{scroll-behavior:auto}.section-head>p{max-width:none}.catalog-preview .section-head{margin-bottom:32px}.catalog-preview .product-info{padding-top:16px}.catalog-preview .product-info h3{margin:8px 0}
+.projects-grid.grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}.projects-grid.grid>article{grid-column:span 4}
+.enquiry-photo{width:100%;height:160px;object-fit:cover;object-position:50% 55%;margin-top:24px;max-width:440px}
+@media(max-width:767px){.projects-grid.grid{grid-template-columns:1fr}.projects-grid.grid>article{grid-column:1}.project-line h3{font-size:26px}.enquiry-photo{max-width:none;height:180px}}
+@media(max-width:480px){.hero__stage{height:224px}}
