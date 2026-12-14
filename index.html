@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Мета-теги для легкого поиска в Google и Яндекс -->
+  <title>Luftstrom — Промышленные воздушно-тепловые завесы из Германии | Подбор и продажа</title>
+  <meta name="description" content="Немецкие воздушно-тепловые завесы Luftstrom (VENTUS, TECTUM, UNIREG) для торговых центров, складов, депо и офисов. Онлайн-подбор за 1 минуту, расчет проекта и доставка.">
+  <meta name="keywords" content="воздушно-тепловые завесы, Luftstrom, купить тепловую завесу, промышленные завесы Германия, водяные тепловые завесы, электрические завесы">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://luftstrom.org/">
+
+  <!-- Open Graph для красивых ссылок в мессенджерах и соцсетях -->
+  <meta property="og:title" content="Luftstrom — Немецкие воздушно-тепловые завесы">
+  <meta property="og:description" content="Энергоэффективная защита входных групп и ворот. Подберите модель под ваш проем онлайн.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://luftstrom.org/">
+
+  <!-- Легкий шрифт Inter и Tailwind CSS (CDN для быстрого старта) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#0F172A',
+              blue: '#0284C7',
+              warm: '#EA580C',
+              light: '#F8FAFC'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Микроразметка Schema.org для поисковых систем -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Luftstrom GmbH",
+    "url": "https://luftstrom.org/",
+    "description": "Производитель промышленных и коммерческих воздушно-тепловых завес и климатического оборудования из Германии.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "DE",
+      "addressLocality": "Harsewinkel"
+    }
+  }
+  </script>
+</head>
+<body class="bg-brand-light text-brand-dark antialiased selection:bg-brand-blue selection:text-white">
+
+  <!-- Шапка сайта (Липкая, с быстрым переходом к заявке) -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-bold text-xl tracking-tight text-brand-dark">
+        <span class="w-3 h-3 rounded-full bg-brand-blue"></span>
+        LUFTSTROM <span class="text-xs font-medium text-slate-400 uppercase tracking-widest hidden sm:inline">Germany</span>
+      </a>
+      
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#selector" class="hover:text-brand-blue transition">Онлайн-подбор</a>
+        <a href="#catalog" class="hover:text-brand-blue transition">Серии завес</a>
+        <a href="#cases" class="hover:text-brand-blue transition">Объекты</a>
+        <a href="#docs" class="hover:text-brand-blue transition">Проектировщикам</a>
+      </nav>
+
+      <a href="#order" class="bg-brand-dark hover:bg-slate-800 text-white text-sm font-medium px-4 py-2.5 rounded-lg transition shadow-sm">
+        Запросить КП
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главный продающий экран (Hero) -->
+    <section class="pt-14 pb-20 sm:pt-20 sm:pb-28 bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-brand-blue text-xs font-semibold">
+            Немецкая инженерия • Экономия тепла до 80%
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-brand-dark leading-[1.15]">
+            Воздушно-тепловые завесы для коммерческих и промышленных объектов
+          </h1>
+          <p class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+            Надежное отсечение холодного воздуха в торговых центрах, логистических комплексах, депо и офисных зданиях. Высота перекрытия проемов до 7 метров.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <a href="#selector" class="inline-flex justify-center items-center px-6 py-3.5 rounded-xl bg-brand-blue hover:bg-sky-700 text-white font-semibold transition shadow-sm">
+              Подобрать модель за 1 минуту
+            </a>
+            <a href="#order" class="inline-flex justify-center items-center px-6 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-brand-dark font-semibold transition">
+              Получить расчет по проекту
+            </a>
+          </div>
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-100 text-sm">
+            <div>
+              <p class="font-bold text-xl text-brand-dark">до 7 м</p>
+              <p class="text-slate-500">высота проема</p>
+            </div>
+            <div>
+              <p class="font-bold text-xl text-brand-dark">EC / AC</p>
+              <p class="text-slate-500">тихие двигатели</p>
+            </div>
+            <div>
+              <p class="font-bold text-xl text-brand-dark">2 часа</p>
+              <p class="text-slate-500">срок подготовки КП</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Визуальная схема работы завесы (SVG — весит 2 КБ, грузится мгновенно) -->
+        <div class="lg:col-span-5">
+          <div class="bg-slate-900 rounded-2xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden">
+            <div class="text-xs uppercase tracking-wider text-slate-400 mb-4">Принцип воздушного барьера</div>
+            <svg viewBox="0 0 360 220" class="w-full h-auto" role="img" aria-label="Схема работы воздушно-тепловой завесы Luftstrom">
+              <!-- Стена и проем -->
+              <rect x="20" y="20" width="320" height="180" rx="8" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+              <!-- Корпус завесы -->
+              <rect x="110" y="28" width="140" height="22" rx="4" fill="#0284C7"/>
+              <text x="180" y="43" font-size="10" fill="#FFFFFF" text-anchor="middle" font-weight="bold">LUFTSTROM</text>
+              <!-- Поток теплого воздуха вниз -->
+              <path d="M125 55 L125 190 M152 55 L152 190 M180 55 L180 190 M208 55 L208 190 M235 55 L235 190" stroke="#EA580C" stroke-width="3" stroke-dasharray="6 4"/>
+              <!-- Холодный воздух снаружи -->
+              <path d="M35 110 L100 110" stroke="#38BDF8" stroke-width="3" marker-end="url(#arrowCold)"/>
+              <text x="65" y="98" font-size="11" fill="#38BDF8" text-anchor="middle">Холод -25°C</text>
+              <!-- Тепло внутри -->
+              <text x="290" y="115" font-size="11" fill="#FB923C" text-anchor="middle">Тепло +21°C</text>
+            </svg>
+            <p class="text-xs text-slate-400 mt-4 leading-relaxed">
+              Ламинарный поток блокирует сквозняки при открытых дверях и воротах, снижая нагрузку на систему отопления здания.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Интерактивный калькулятор подбора (Главный инструмент продаж) -->
+    <section id="selector" class="py-16 sm:py-24">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <h2 class="text-2xl sm:text-3xl font-bold text-brand-dark">Быстрый подбор серии оборудования</h2>
+          <p class="text-slate-600 mt-2">Укажите параметры вашего проема — система предложит оптимальную линейку Luftstrom.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+          <div class="grid sm:grid-cols-3 gap-6">
+            <div>
+              <label for="heightSelect" class="block text-sm font-semibold text-slate-700 mb-2">Высота проема</label>
+              <select id="heightSelect" onchange="calculateModel()" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-brand-blue">
+                <option value="low">До 2.5 м (офис, магазин)</option>
+                <option value="mid" selected>2.5 – 4.0 м (ТЦ, автосалон)</option>
+                <option value="high">4.0 – 7.0 м (склад, депо, ангар)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="heatSelect" class="block text-sm font-semibold text-slate-700 mb-2">Источник тепла</label>
+              <select id="heatSelect" onchange="calculateModel()" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-brand-blue">
+                <option value="water" selected>Водяной теплообменник</option>
+                <option value="electric">Электрический нагрев (ТЭН)</option>
+                <option value="ambient">Без нагрева (шибер / холод)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="mountSelect" class="block text-sm font-semibold text-slate-700 mb-2">Тип установки</label>
+              <select id="mountSelect" onchange="calculateModel()" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-brand-blue">
+                <option value="horizontal" selected>Горизонтальная над проемом</option>
+                <option value="vertical">Вертикальная сбоку</option>
+                <option value="recessed">Скрытая в потолок</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Результат подбора -->
+          <div id="resultBox" class="mt-8 p-5 rounded-xl bg-sky-50 border border-sky-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-brand-blue">Рекомендуемая серия</span>
+              <h3 id="recTitle" class="text-xl font-bold text-brand-dark mt-0.5">Luftstrom VENTUS W (Водяная)</h3>
+              <p id="recDesc" class="text-sm text-slate-600 mt-1">Оптимальна для входных групп высотой до 4 метров. Низкий уровень шума, энергосберегающие вентиляторы.</p>
+            </div>
+            <button onclick="selectForOrder()" class="shrink-0 bg-brand-warm hover:bg-orange-700 text-white font-semibold text-sm px-5 py-3 rounded-xl transition cursor-pointer">
+              Запросить цену →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог основных серий -->
+    <section id="catalog" class="py-16 bg-white border-y border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="mb-10">
+          <h2 class="text-2xl sm:text-3xl font-bold text-brand-dark">Основные линейки оборудования</h2>
+          <p class="text-slate-600 mt-2">Серийное производство и изготовление нестандартных размеров под заказ.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Карточка 1 -->
+          <article class="rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-brand-blue transition">
+            <div>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700">Коммерческие объекты</span>
+              <h3 class="text-xl font-bold mt-4">Серия VENTUS</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Универсальные завесы для магазинов, бизнес-центров и ресторанов. Современный корпус, низкий уровень шума и удобная автоматика.
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slate-700 border-t border-slate-100 pt-4">
+                <li>• Высота установки: <strong>2.0 – 4.2 м</strong></li>
+                <li>• Нагрев: <strong>Вода / Электро / Без нагрева</strong></li>
+                <li>• Длина корпуса: <strong>1.0 / 1.5 / 2.0 / 2.5 м</strong></li>
+              </ul>
+            </div>
+            <button onclick="quickOrder('Серия VENTUS')" class="mt-6 w-full py-2.5 rounded-xl border border-brand-dark text-brand-dark hover:bg-brand-dark hover:text-white font-semibold text-sm transition cursor-pointer">
+              Получить прайс и ТТХ
+            </button>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-brand-blue transition">
+            <div>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded bg-orange-50 text-brand-warm">Промышленность и склады</span>
+              <h3 class="text-xl font-bold mt-4">Серия TECTUM</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Мощные промышленные завесы для ворот логистических терминалов, ангаров, депо и автомоечных комплексов.
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slate-700 border-t border-slate-100 pt-4">
+                <li>• Высота/ширина ворот: <strong>до 7.0 м</strong></li>
+                <li>• Монтаж: <strong>Горизонтальный и вертикальный</strong></li>
+                <li>• Корпус: <strong>Усиленная сталь с антикоррозией</strong></li>
+              </ul>
+            </div>
+            <button onclick="quickOrder('Серия TECTUM')" class="mt-6 w-full py-2.5 rounded-xl border border-brand-dark text-brand-dark hover:bg-brand-dark hover:text-white font-semibold text-sm transition cursor-pointer">
+              Получить прайс и ТТХ
+            </button>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-brand-blue transition">
+            <div>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded bg-sky-50 text-brand-blue">Скрытый и дизайн-монтаж</span>
+              <h3 class="text-xl font-bold mt-4">Серия UNIREG</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Компактные решения для встраивания в подвесной потолок или колонны входной группы без нарушения архитектуры интерьера.
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slate-700 border-t border-slate-100 pt-4">
+                <li>• Высота установки: <strong>до 3.5 м</strong></li>
+                <li>• Исполнение: <strong>Кассетное / Дизайнерское</strong></li>
+                <li>• Интеграция: <strong>BMS / Modbus</strong></li>
+              </ul>
+            </div>
+            <button onclick="quickOrder('Серия UNIREG')" class="mt-6 w-full py-2.5 rounded-xl border border-brand-dark text-brand-dark hover:bg-brand-dark hover:text-white font-semibold text-sm transition cursor-pointer">
+              Получить прайс и ТТХ
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок доверия и кейсов -->
+    <section id="cases" class="py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 grid md:grid-cols-2 gap-8 items-center">
+          <div class="space-y-4">
+            <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Опыт эксплуатации в Европе и СНГ</span>
+            <h2 class="text-2xl sm:text-3xl font-bold">Проверено на крупных транспортных и коммерческих узлах</h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Оборудование Luftstrom работает на объектах с интенсивным трафиком, включая железнодорожные депо <strong>Deutsche Bahn</strong>, распределительные центры и сетевые ритейл-парки.
+            </p>
+          </div>
+          <div id="docs" class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 space-y-4">
+            <h3 class="font-bold text-lg">Инженерам и проектировщикам</h3>
+            <p class="text-sm text-slate-300">
+              Предоставляем полный пакет технической документации для закладки в проект:
+            </p>
+            <ul class="text-sm text-slate-200 space-y-1.5">
+              <li>✓ Паспорта, аэродинамические графики и сертификаты</li>
+              <li>✓ Чертежи в форматах DWG / PDF и схемы обвязки</li>
+              <li>✓ Помощь в заполнении опросного листа за 15 минут</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Форма заявки (Конверсионный блок) -->
+    <section id="order" class="py-16 bg-white border-t border-slate-200">
+      <div class="max-w-xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl sm:text-3xl font-bold text-brand-dark">Запросить расчет и коммерческое предложение</h2>
+          <p class="text-slate-600 mt-2 text-sm">Инженер свяжется с вами, уточнит детали проема и пришлет КП с актуальными ценами и сроками поставки.</p>
+        </div>
+
+        <form id="leadForm" onsubmit="handleSubmit(event)" class="space-y-4 bg-brand-light p-6 sm:p-8 rounded-2xl border border-slate-200">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Выбранная модель или задача</label>
+            <input type="text" id="modelInput" name="model" placeholder="Например: Luftstrom VENTUS W, проем 3х3 м" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:outline-none focus:border-brand-blue">
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Ваше имя *</label>
+              <input type="text" required placeholder="Александр" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:outline-none focus:border-brand-blue">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Телефон или Telegram *</label>
+              <input type="text" required placeholder="+7 (999) 000-00-00" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:outline-none focus:border-brand-blue">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Email для отправки КП</label>
+            <input type="email" placeholder="engineer@company.ru" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:outline-none focus:border-brand-blue">
+          </div>
+
+          <button type="submit" class="w-full bg-brand-blue hover:bg-sky-700 text-white font-semibold py-3.5 rounded-xl transition shadow-sm cursor-pointer">
+            Отправить заявку на расчет
+          </button>
+
+          <p id="formSuccess" class="hidden text-center text-sm font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl p-3">
+            Спасибо! Заявка сформирована. Инженер свяжется с вами в ближайшее время.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="bg-slate-950 text-slate-400 py-10 text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div>
+        <span class="text-white font-bold">LUFTSTROM</span> — Климатическое оборудование из Германии.
+      </div>
+      <div class="text-xs text-slate-500">
+        © 2026 Luftstrom. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Легкий скрипт логики калькулятора и формы (без внешних библиотек) -->
+  <script>
+    let currentRecommended = 'Luftstrom VENTUS W (Водяная)';
+
+    function calculateModel() {
+      const height = document.getElementById('heightSelect').value;
+      const heat = document.getElementById('heatSelect').value;
+      const mount = document.getElementById('mountSelect').value;
+
+      const heatLabels = {
+        water: { code: 'W', text: 'Водяной нагрев' },
+        electric: { code: 'E', text: 'Электрический нагрев' },
+        ambient: { code: 'A', text: 'Без нагрева' }
+      };
+
+      let series = 'VENTUS';
+      let desc = 'Оптимальна для входных групп с умеренным потоком посетителей. Тихая работа и точная регулировка.';
+
+      if (height === 'high') {
+        series = 'TECTUM';
+        desc = 'Промышленная серия с повышенной дальнобойностью струи для высоких ворот, складов и депо.';
+      } else if (mount === 'recessed') {
+        series = 'UNIREG';
+        desc = 'Кассетная серия для скрытого монтажа в запотолочное пространство без нарушения дизайна.';
+      } else if (mount === 'vertical') {
+        series = 'TECTUM / VENTUS Vertical';
+        desc = 'Вертикальная установка сбоку от проема для защиты всей высоты двери.';
+      }
+
+      currentRecommended = `Luftstrom ${series} ${heatLabels[heat].code} (${heatLabels[heat].text})`;
+      document.getElementById('recTitle').textContent = currentRecommended;
+      document.getElementById('recDesc').textContent = desc;
+    }
+
+    function selectForOrder() {
+      const input = document.getElementById('modelInput');
+      input.value = currentRecommended;
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+      input.focus();
+    }
+
+    function quickOrder(seriesName) {
+      const input = document.getElementById('modelInput');
+      input.value = `Запрос прайса и ТТХ: ${seriesName}`;
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+      input.focus();
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('formSuccess').classList.remove('hidden');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
